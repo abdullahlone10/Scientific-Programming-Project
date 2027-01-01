@@ -1,0 +1,5 @@
+Research Question:
+In a mutating population initialized near AllD (p, q ≈ 0.075), how do increasing temptation T ∈ {5.0-7.5} (with R = 4, P = 1, S = 0) and mutation rate μ ∈ {0.005-0.10} jointly alter (1) the evolutionary trajectory in (p, q)-space and (2) the probability of escaping defection into a high-cooperation niche (p > 0.5)?
+
+Hypothesis:
+High temptation (T) traps populations in defection (p < 0.5), but a higher mutation rate (μ) overcomes this barrier and enables cooperation (p > 0.5).
